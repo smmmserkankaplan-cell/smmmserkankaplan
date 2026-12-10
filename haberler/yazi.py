@@ -41,7 +41,7 @@ for sec in sections:
     else: body.append(f"<h2>{inline(head)}</h2>\n{block(rest)}")
 url = f"{BASE}haberler/{slug}.html"
 desc = (summary + " İzmir Karşıyaka mali müşavir: 0532 515 50 35")[:300]
-ld = json.dumps({"@context":"https://schema.org","@type":"Article","headline":title,"datePublished":date,"dateModified":date,"image":BASE+cover,"inLanguage":"tr","author":{"@type":"Person","name":"SMMM Serkan Kaplan"},"publisher":{"@type":"AccountingService","name":"Serkan Kaplan Mali Müşavirlik","telephone":"+90 532 515 50 35","address":{"@type":"PostalAddress","streetAddress":"Karşıyaka Tower, Bahçelievler Mah. 1831/14 Sok. No:12/1","addressLocality":"Karşıyaka","addressRegion":"İzmir","addressCountry":"TR"},"url":BASE},"mainEntityOfPage":url}, ensure_ascii=False)
+ld = json.dumps({"@context":"https://schema.org","@type":"Article","headline":title,"datePublished":date,"dateModified":date,"image":BASE+cover,"inLanguage":"tr","author":{"@type":"Person","@id":"https://www.serkankaplan.com.tr/#serkan-kaplan","name":"Serkan Kaplan","honorificPrefix":"SMMM","jobTitle":"Serbest Muhasebeci Mali Müşavir","url":"https://www.serkankaplan.com.tr/hakkimizda"},"publisher":{"@type":"AccountingService","name":"Serkan Kaplan Mali Müşavirlik","telephone":"+90 532 515 50 35","address":{"@type":"PostalAddress","streetAddress":"Bahçelievler Mah. 1831/14 Sok. No:12 D:1 Karşıyaka Tower","postalCode":"35600","addressLocality":"Karşıyaka","addressRegion":"İzmir","addressCountry":"TR"},"url":BASE},"mainEntityOfPage":url}, ensure_ascii=False)
 e = lambda s: html.escape(s)
 wa = "https://wa.me/905325155035?text=" + __import__("urllib.parse").parse.quote(f"Merhaba, '{title}' yazınız hakkında bilgi almak istiyorum.")
 srchtml = " · ".join(f'<a href="{u}">{e(n)}</a>' for n, u in src)
