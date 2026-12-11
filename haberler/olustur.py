@@ -14,7 +14,7 @@ page = f'''<!doctype html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Bizden Haberler: Vergi, SGK ve Mevzuat Rehberleri | İzmir Mali Müşavir Serkan Kaplan</title>
-<meta name="description" content="Karşıyaka mali müşavir SMMM Serkan Kaplan'dan esnaf, şirketler ve sektörler için güncel vergi, SGK ve mevzuat yazıları. Ücretsiz ön görüşme: 0532 515 50 35">
+<meta name="description" content="Karşıyaka mali müşavir SMMM Serkan Kaplan'dan esnaf, şirketler ve sektörler için güncel vergi, SGK ve mevzuat yazıları. Cep 0532 515 50 35, ofis 0232 503 00 30.">
 <link rel="canonical" href="{BASE}haberler/">
 <meta name="robots" content="index,follow">
 <meta name="theme-color" content="#071B2C">
@@ -32,7 +32,7 @@ page = f'''<!doctype html>
   <p style="margin-top:22px;font-size:15px"><a href="../">Ana sayfa</a> › Bizden Haberler</p>
   <span class="meta">Bizden Haberler</span>
   <h1>Vergi, SGK ve mevzuat değişikliklerini sade bir dille anlatıyoruz</h1>
-  <p class="lead">İzmir'de esnaf, şirketler ve farklı sektörler için güncel rehberler. Sorunuz varsa arayın: <a href="tel:+905325155035"><b>0532 515 50 35</b></a></p>
+  <p class="lead">İzmir'de esnaf, şirketler ve farklı sektörler için güncel rehberler. İletişim: cep <a href="tel:+905325155035"><b>0532 515 50 35</b></a>, ofis <a href="tel:+902325030030">0232 503 00 30</a></p>
 <div class="list">
 {cards}
 </div>
